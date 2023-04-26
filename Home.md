@@ -70,7 +70,7 @@ Chromosome definitions are formatted as follows: `chr - ID LABEL START END COLOR
 3. Rename the output `P. veris plot ideo + heat + histo`
 4. Examine the resulting plot
 
-### Add link track connecting syntenic blocks
+### Add a link track connecting syntenic blocks
 
 1. Click Re-run on the previous Circos tool run (for example `P. veris plot ideo + heat + histo`)
 2. Add a new Link Track for the synteny data
