@@ -26,7 +26,7 @@ Files required:
 
 ### Ideogram
 1. On "Tools" (top-left of the page) search for  "circos" and select "**Circos** visualizes data in a circular layout" and run it with the following parameters:
-* In "Versions" (logo with three boxes on the top bar): `Switch to 0.69.8+galaxy12`
+* In "Versions" (logo with three boxes on the top bar): Switch to `0.69.8+galaxy12`
 * In “Karyotype”:
   * “Reference Genome Source”: `Custom Karyotype`
     * “Karyotype Configuration”: `pveris_karyotype.tsv`
