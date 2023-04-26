@@ -1,7 +1,5 @@
 In this project you will compare the genome assemblies of two closely-related species of the genus _Primula_ (_Primula veris_ and _Primula edelbergii_), and 1) identify similarities and differences in the distribution of several genomic features, and search for evidence of a whole-genome duplication.
 
-[[_TOC_]]
-
 # Genome assembly evaluation
 Files required:
 * `pveris_genome`: FASTA file of the _Primula veris_ genome assembly
