@@ -179,7 +179,7 @@ library(ggplot2)
 ```
 Read the table containing the Ks values for _P. veris_ vs _P. veris_, _P. edelbergii_ vs _P. edelbergii_, and _P. veris_ vs _P. edelbergii_, and store it in a variable called `all_ks`:
 ```R
-all_ks  <- read.delim("/home/giacomo/work/bio302/pve_ped_circos/all_ks2.tsv", header = FALSE)
+all_ks  <- read.delim("all_ks2.tsv", header = FALSE)
 ```
 You can check what the table looks like by typing one of the two following commands:
 ```R
