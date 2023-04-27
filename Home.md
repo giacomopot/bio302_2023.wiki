@@ -211,4 +211,4 @@ geom_vline(xintercept = 1, linetype="dotdash") +
 ```
 Try different values of `xintercept` until you identify at which Ks value each peak is centered.
 
-If you have time, you can make the plot nicer by changing [title and axes labels](http://www.sthda.com/english/wiki/ggplot2-title-main-axis-and-legend-titles), [theme and back ground color](http://www.sthda.com/english/wiki/ggplot2-themes-and-background-colors-the-3-elements), colors (I'd recommend to chose three colors and use `scale_fill_manual`), etc.
+If you have time, you can make the plot nicer by changing [title and axes labels](http://www.sthda.com/english/wiki/ggplot2-title-main-axis-and-legend-titles), [theme and back ground color](http://www.sthda.com/english/wiki/ggplot2-themes-and-background-colors-the-3-elements), colors (I'd recommend to chose three colors and use `scale_fill_manual()`), etc.
