@@ -1,6 +1,6 @@
 In this project you will compare the genome assemblies of two closely-related species of the genus _Primula_ (_Primula veris_ and _Primula edelbergii_), and 1) identify similarities and differences in the distribution of several genomic features, and search for evidence of a whole-genome duplication.
 
-# Genome assembly evaluation
+# Genome assembly evaluation (Quast)
 Files required:
 * `pveris_genome`: FASTA file of the _Primula veris_ genome assembly
 * `pedelbergii_genome`: FASTA file of the _Primula edelbergii_ genome assembly 
@@ -11,7 +11,7 @@ Questions:
 * What are the basic statistics of the two assemblies (genome size, N50, L50, etc. - select the most significant to you)?
 * Knowing that _P. veris_ has a basal chromosome number of 11, while _Primula edelbergii_ has 9 chromosomes, can we define any/both these two assemblies as "chromosome-scale"?
 
-# Circle plots
+# Circle plots (Circos)
 A widely-used way of summarizing different features o a genome is circle plot (for a general tutorial see [this link](https://training.galaxyproject.org/training-material/topics/visualisation/tutorials/circos/tutorial.html) - your job today will be similar to the "Cancer Genomics" example). Here you will generate a circle plot for _Primula veris_, one for _Primula edelbergii_, and one representing the syntenyc blocks identified between _Primula veris_, one for _Primula edelbergii_.
 
 ## Circle plot of _P. veris_
@@ -142,7 +142,7 @@ Question:
 * We know that _P. edelbergii_ has 2 chromosomes less than _P. veris_; is this due to two chromosome fusions or do the two genomes show more diffused rearrangements.
 * Can you detect which chromosome(s) of one species correspond to which chromosome(s) of the other species?
 
-# Whole genome alignment
+# Whole genome alignment (Chromeister)
 Generate a dot-plot from the alignemnt of the two genomes using Chromeister.
 
 Files required:
@@ -159,7 +159,7 @@ ultra-fast pairwise genome comparisons" and run it with the following parameters
 
 Question: can you identify which chromosome(s) of one species correspond to which chromosome(s) of the other species?
 
-# Whole-genome duplication
+# Whole-genome duplication (R)
 As said before, it has been proposed that a whole-genome duplication occurred in the Primulaceae family (https://doi.org/10.1002/ajb2.1469). Here we ask ourselves:
 * Can we detect a WGD in _P. veris_?
 * Can we detect a WGD in _P. edelbergii_?
@@ -167,7 +167,8 @@ As said before, it has been proposed that a whole-genome duplication occurred in
 
 To answer these questions, we plot the distribution of synonymous substitutions per synonimous site (Ks; see lecture on Comparative Genomics) calculated between paralogous gene pairs in the two species searately, and calculated between orthologous gene pairs of the two species. This analysis will be performed in Rstudio.
 
-For the analyses in Rstudio, we first will set up the directory where we have all the data in your computer by clicking in 'Session > Set Working Directory > Choose Directory ...'. Alternatively, you can use the following command:
+
+As a first step, download from Galaxy the file `all_ks2.tsv`. Then open Rstudio and, as first step, set up the directory where you have stored the file you have just downloaded by clicking 'Session > Set Working Directory > Choose Directory ...'. Alternatively, you can use the following command:
 ```R
 setwd('~/where/ever/directory/your/data/is/')
 ```
